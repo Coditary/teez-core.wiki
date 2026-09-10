@@ -8,7 +8,7 @@ cmake --build build
 ctest --test-dir build --output-on-failure
 ```
 
-Standalone — no dependency on teez-cli.
+Standalone: no dependency on teez-cli.
 
 ## Optional embedded worker tests
 

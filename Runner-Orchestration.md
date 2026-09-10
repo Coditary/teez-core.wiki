@@ -30,7 +30,7 @@ When multiple matches exist and `parallel_runners` is true, core may launch runn
 set_in_process_worker([](path, ostream&) { return run_worker(path, runtime, ostream); });
 ```
 
-When set, worker plugin's command is not spawned — core calls the lambda instead.
+When set, worker plugin's command is not spawned: core calls the lambda instead.
 
 ## Coverage path
 

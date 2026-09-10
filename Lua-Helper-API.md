@@ -2,7 +2,7 @@
 
 C++ injects these globals into every plugin Lua state (`lua_helpers.cpp`).
 
-## `fs` — filesystem
+## `fs`: filesystem
 
 ```lua
 fs.exists("pytest.ini")           -- boolean
@@ -16,7 +16,7 @@ local data = json.decode('{"ok":true}')
 local text = json.encode({ event = "pass" })
 ```
 
-## `sys` — subprocess
+## `sys`: subprocess
 
 ```lua
 local output = sys.exec("pytest", { "--collect-only", "-q", "." })
@@ -35,7 +35,7 @@ filter.serialize_id(descriptor)
 filter.matches(descriptor, filters)
 ```
 
-## `teez` — host metadata
+## `teez`: host metadata
 
 Injected fields vary by host:
 
@@ -50,7 +50,7 @@ Global table from resolved `teez.config.lua` (read-only in plugins).
 
 ## `http`
 
-Available in **worker** runtime and harness plugins linked with `coditary_lua_net` — not in all core-only plugin contexts.
+Available in **worker** runtime and harness plugins linked with `coditary_lua_net`: not in all core-only plugin contexts.
 
 ## Error handling
 

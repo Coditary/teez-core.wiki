@@ -33,19 +33,19 @@ teez-cli  ──►  teez-core  ──►  Lua plugin  ──►  child process
 
 ## Chapters
 
-- **[[Architecture]]** — data flow, key C++ types
-- **[[Plugin System]]** — manifest + Lua contract
-- **[[Plugin Manifests]]** — JSON schema, anchors, priority
-- **[[Writing Plugins]]** — `list`, `build_command`, `parse_line`
-- **[[Discovery]]** — matching rules, implicit worker fallback
-- **[[Runner Orchestration]]** — `run_context`, parallel runners
-- **[[Configuration Resolution]]** — parent search, profiles, projects
-- **[[Lua Helper API]]** — `fs`, `json`, `sys`, `filter`
-- **[[Built-in Runners]]** — pytest, ctest, worker, dummy
-- **[[Harnesses]]** — process, docker, kubernetes, …
-- **[[Process Streaming]]** — async stdout, signals, exit codes
-- **[[Test Report Model]]** — canonical JSON, codecs
-- **[[Coverage Pipeline]]** — LCOV, Cobertura, JUnit export
-- **[[Signals and Exit Codes]]** — SIGINT, CI exit mapping
-- **[[Building and Testing]]** — CMake, Catch2, fuzz
-- **[[Integrating teez-core]]** — embed in your own binary
+- **[[Architecture]]**: data flow, key C++ types
+- **[[Plugin System]]**: manifest + Lua contract
+- **[[Plugin Manifests]]**: JSON schema, anchors, priority
+- **[[Writing Plugins]]**: `list`, `build_command`, `parse_line`
+- **[[Discovery]]**: matching rules, implicit worker fallback
+- **[[Runner Orchestration]]**: `run_context`, parallel runners
+- **[[Configuration Resolution]]**: parent search, profiles, projects
+- **[[Lua Helper API]]**: `fs`, `json`, `sys`, `filter`
+- **[[Built-in Runners]]**: pytest, ctest, worker, dummy
+- **[[Harnesses]]**: process, docker, kubernetes, …
+- **[[Process Streaming]]**: async stdout, signals, exit codes
+- **[[Test Report Model]]**: canonical JSON, codecs
+- **[[Coverage Pipeline]]**: LCOV, Cobertura, JUnit export
+- **[[Signals and Exit Codes]]**: SIGINT, CI exit mapping
+- **[[Building and Testing]]**: CMake, Catch2, fuzz
+- **[[Integrating teez-core]]**: embed in your own binary

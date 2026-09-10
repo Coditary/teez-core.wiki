@@ -16,7 +16,7 @@ kExitInterrupted = 130;
 - Any test failure or error → `1`
 - Clean pass → `0`
 
-Child exit codes are not forwarded verbatim — teez normalizes for CI consistency.
+Child exit codes are not forwarded verbatim: teez normalizes for CI consistency.
 
 ## Signal registration
 

@@ -1,6 +1,6 @@
 # Harnesses
 
-Harnesses wrap **worker tests** with environment setup — start docker compose, spawn processes, etc.
+Harnesses wrap **worker tests** with environment setup: start docker compose, spawn processes, etc.
 
 ## Selection
 

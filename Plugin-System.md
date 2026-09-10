@@ -54,7 +54,7 @@ Manifests sorted by **priority** (higher first).
 
 ## Further reading
 
-- [[Plugin Manifests]] — JSON schema
-- [[Writing Plugins]] — step-by-step guide
-- [[Lua Helper API]] — injected functions
-- [[Built-in Runners]] — reference implementations
+- [[Plugin Manifests]]: JSON schema
+- [[Writing Plugins]]: step-by-step guide
+- [[Lua Helper API]]: injected functions
+- [[Built-in Runners]]: reference implementations

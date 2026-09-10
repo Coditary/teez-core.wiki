@@ -29,7 +29,7 @@ On SIGINT/SIGTERM:
 
 ## In-process bypass
 
-When `in_process_worker` callback is set, no subprocess is spawned for worker runs — events emitted directly from worker C++ code.
+When `in_process_worker` callback is set, no subprocess is spawned for worker runs: events emitted directly from worker C++ code.
 
 ## Backpressure
 
